@@ -6,7 +6,7 @@
 # .github/dependabot.yml) watches the :latest tag and opens a PR to bump the
 # digest when OSS-Fuzz publishes a new base image, so pinning does not mean going
 # stale.
-FROM gcr.io/oss-fuzz-base/base-builder:latest@sha256:e96426c2bc4ae3ed9052ee49fbe6e00dae56e5be0b2b272282bf9d36723dcb52
+FROM gcr.io/oss-fuzz-base/base-builder:latest@sha256:3559aac7afdd97af6a2084276b32c537d47c39e0afafb55e9daeef58c8004020
 COPY . $SRC/imemodepersistence
 WORKDIR $SRC/imemodepersistence
 COPY .clusterfuzzlite/build.sh $SRC/
